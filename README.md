@@ -7,7 +7,7 @@ StepManiaRPC is a tool created for StepMania that adds native Discord Rich Prese
 
 - [StepMania 5.0.12](https://www.stepmania.com/download/)
 - Windows
-- Discord Desktop
+- Discord (Desktop)
 
 ## Authors
 
