@@ -2,6 +2,7 @@
 
 ### Requirements
 
+- Windows
 - [CMake 3.20 or newer](https://cmake.org/download/).
 - [Visual Studio 2022](https://visualstudio.microsoft.com/) with the **Desktop development with C++** workload.
 - Internet connection for the first build, as CMake downloads Lua 5.1.1 during configuration.
