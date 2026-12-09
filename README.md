@@ -19,4 +19,4 @@ To download the latest version, visit the [Releases](https://github.com/kirito-k
 
 ## Compiling
 
-To learn how compile StepManiaRPC manually, see [this document]().
+To learn how compile StepManiaRPC manually, see [this document](https://github.com/kirito-kazuto-fnf/StepManiaRPC/blob/main/compiling.md).
