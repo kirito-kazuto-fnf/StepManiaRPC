@@ -9,10 +9,14 @@ StepManiaRPC is a tool created for StepMania that adds native Discord Rich Prese
 - Windows
 - Discord (Desktop)
 
+## Releases
+
+To download the latest version, visit the [Releases](https://github.com/kirito-kazuto-fnf/StepManiaRPC/releases/) section and download the latest release.
+
 ## Authors
 
 - [@kirito-kazuto-fnf](https://github.com/kirito-kazuto-fnf) - Developer
 
-## Releases
+## Compiling
 
-To download the latest version, visit the [Releases](https://github.com/kirito-kazuto-fnf/StepManiaRPC/releases/) section and download the latest release.
+To learn how compile StepManiaRPC manually, see [this document]().
